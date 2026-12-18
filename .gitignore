@@ -1,2 +1,102 @@
-node_modules/
+
+# =================================
+# ENVIRONMENT VARIABLES & SECRETS
+# =================================
 .env
+.env.*
+!.env.example
+!.env.sample
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+secrets/
+credentials/
+service-account*.json
+
+# =================================
+# DATABASE & BACKUPS
+# =================================
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.sql.gz
+database-backups/
+db-backups/
+
+# =================================
+# PYTHON ENVIRONMENT
+# =================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =================================
+# NODE / REACT
+# =================================
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# =================================
+# AI / MACHINE LEARNING
+# =================================
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+*.keras
+*.safetensors
+*.tflite
+
+# YOLO training outputs
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Datasets
+datasets/
+dataset/
+Fastener Detection.v1i.yolov8/
+
+# =================================
+# LOGS & TEMPORARY FILES
+# =================================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# =================================
+# IDE / OS
+# =================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =================================
+# UPLOADED PRIVATE DATA
+# =================================
+uploads/
+private-uploads/
+
+# Ultralytics configuration and cache
+.ultralytics/
+**/.ultralytics/
+backend/ai-services/.ultralytics/
